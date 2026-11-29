@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "Tu16XjOQ7gQ",
+   "title": "간병인 없이도 입원할 수 있어요",
+   "published": "2026-11-28",
+   "url": "https://www.youtube.com/watch?v=Tu16XjOQ7gQ"
+  },
+  {
    "id": "4bpa5gp5eVc",
    "title": "단순 경비 업무인줄...? 안전한 병원을 위한 일들",
    "published": "2026-11-27",
@@ -67,15 +73,9 @@
    "title": "환자의 혈액, 소변에서 단서를 찾는 사람들",
    "published": "2026-11-25",
    "url": "https://www.youtube.com/watch?v=jjAs9JGEt_c"
-  },
-  {
-   "id": "hpU0FnD4NcQ",
-   "title": "2026년 췌장암 환자를 위한 건강강좌",
-   "published": "2026-11-25",
-   "url": "https://www.youtube.com/watch?v=hpU0FnD4NcQ"
   }
  ],
- "updated": "2026-11-28T19:57:19Z",
+ "updated": "2026-11-29T02:01:54Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
