@@ -75,12 +75,16 @@
    "url": "https://www.youtube.com/watch?v=HXJNdZvh-U4"
   }
  ],
- "updated": "2026-11-30T13:29:35Z",
+ "updated": "2026-12-01T05:45:50Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
  "excluded": [
+  {
+   "src": "news",
+   "title": "[AMC Real Story] The Day We’ve Been Waiting For: A Baby Diagnosed with Acute Myeloid Leukemia at Just 50 Days Old"
+  },
   {
    "src": "news",
    "title": "Asan Medical Center Receives National Certification for Its Electronic Medical Record System, AMIS 3.0"
