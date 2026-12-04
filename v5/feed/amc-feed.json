@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "id": 3330,
+   "date": "2026-12-04",
+   "title": "“Do I Need to Fast?” Most Blood Test Results Are Minimally Affected by Fasting Duration",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3330"
+  },
+  {
+   "id": 3329,
+   "date": "2026-12-03",
+   "title": "Cholesterol Management Needed Early in Treatment with Oral Medications for Atopic Dermatitis and Rheumatoid Arthritis",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3329"
+  },
+  {
    "id": 3327,
    "date": "2026-11-27",
    "title": "20,000 People in Their 30s Diagnosed with Cancer Annually, Prompting Discussion on How to Overcome Early-Onset Cancer",
@@ -23,21 +35,15 @@
    "date": "2026-11-23",
    "title": "LEFT MAIN SUMMIT-COMPLEX PCI 2026: International Conference on Left Main and Complex Coronary Interventions",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3323"
-  },
-  {
-   "id": 3322,
-   "date": "2026-11-20",
-   "title": "Chairman Seung-Il Park of Asan Healthcare System and President Je-Hwan Lee of Asan Medical Center",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3322"
-  },
-  {
-   "id": 3320,
-   "date": "2026-11-19",
-   "title": "AI Improves Diagnostic Accuracy for Rare Kidney Cancer, but Its Effectiveness Depends on Physician Acceptance",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3320"
   }
  ],
  "videos": [
+  {
+   "id": "GRV8p94H6aI",
+   "title": "가장 작은 생명들을 지키는 사람들이 있습니다. [신생아과 의사 편 - 하루;병원에 사는 사람들]",
+   "published": "2026-12-03",
+   "url": "https://www.youtube.com/watch?v=GRV8p94H6aI"
+  },
   {
    "id": "UU_lIQQVUq4",
    "title": "심장이식은 시간과의 싸움...!?",
@@ -67,15 +73,9 @@
    "title": "[제38회 아산상 사회봉사상] 사단법인 별의친구들 김현수 이사장 ‘소외된 청소년과 청년의 회복과 성장을 돕다’",
    "published": "2026-11-26",
    "url": "https://www.youtube.com/watch?v=xW1ywKx3298"
-  },
-  {
-   "id": "HXJNdZvh-U4",
-   "title": "[제38회 아산상 의료봉사상] 박가정의학과의원 박철성 원장 '의료 사각지대에서 인술을 실천하다'",
-   "published": "2026-11-25",
-   "url": "https://www.youtube.com/watch?v=HXJNdZvh-U4"
   }
  ],
- "updated": "2026-12-03T02:05:55Z",
+ "updated": "2026-12-04T04:10:13Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -88,10 +88,6 @@
   {
    "src": "news",
    "title": "Asan Medical Center Receives National Certification for Its Electronic Medical Record System, AMIS 3.0"
-  },
-  {
-   "src": "news",
-   "title": "Lymph Node Metastasis in Lung Cancer: Number of Metastatic Lymph Nodes Also Plays a Key Role in Determining Survival"
   },
   {
    "src": "video",
@@ -108,10 +104,6 @@
   {
    "src": "video",
    "title": "평범한 하루의 소중함을 알았습니다 | 리얼스토리"
-  },
-  {
-   "src": "video",
-   "title": "암 치료 후 건강한 피부 되찾기｜2026 피부암 건강강좌"
   }
  ],
  "errors": []
