@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "olGzO1bKsKo",
+   "title": "최신 연구들로 검증된 심장수술",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=olGzO1bKsKo"
+  },
+  {
    "id": "bCLvgUN3GyU",
    "title": "[심장]  통증이 적고 회복이 빠른 최신 심장수술 ㅣ 연구 결과로 검증된 최소침습 수술의 효과 ㅣ 심장혈관흉부외과 유재석 교수",
    "published": "2026-12-04",
@@ -67,15 +73,9 @@
    "title": "심장이식은 시간과의 싸움...!?",
    "published": "2026-11-29",
    "url": "https://www.youtube.com/watch?v=UU_lIQQVUq4"
-  },
-  {
-   "id": "Tu16XjOQ7gQ",
-   "title": "간병인 없이도 입원할 수 있어요",
-   "published": "2026-11-28",
-   "url": "https://www.youtube.com/watch?v=Tu16XjOQ7gQ"
   }
  ],
- "updated": "2026-12-07T07:59:27Z",
+ "updated": "2026-12-07T22:48:23Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
