@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3332,
+   "date": "2026-12-07",
+   "title": "Asan Medical Center Reaches 2,000 Minimally Invasive Adrenalectomies Using a Posterior Rather Than an Abdominal Approach",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3332"
+  },
+  {
    "id": 3331,
    "date": "2026-12-04",
    "title": "BTS Member Jin Donates 100 Million KRW to Asan Medical Center",
@@ -29,12 +35,6 @@
    "date": "2026-11-25",
    "title": "Russian Medical Team Performs First Thyroid Radiofrequency Ablation in Russia After Training at Asan Medical Center",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3324"
-  },
-  {
-   "id": 3325,
-   "date": "2026-11-25",
-   "title": "Asan Foundation Holds 38th Asan Award in Medicine Ceremony",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3325"
   }
  ],
  "videos": [
@@ -75,7 +75,7 @@
    "url": "https://www.youtube.com/watch?v=Tu16XjOQ7gQ"
   }
  ],
- "updated": "2026-12-07T00:10:19Z",
+ "updated": "2026-12-07T07:59:27Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
