@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "oHiphgjhKTI",
+   "title": "최소침습 심장수술의 장점",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=oHiphgjhKTI"
+  },
+  {
    "id": "olGzO1bKsKo",
    "title": "최신 연구들로 검증된 심장수술",
    "published": "2026-12-07",
@@ -67,15 +73,9 @@
    "title": "가장 작은 생명들을 지키는 사람들이 있습니다. [신생아과 의사 편 - 하루;병원에 사는 사람들]",
    "published": "2026-12-03",
    "url": "https://www.youtube.com/watch?v=GRV8p94H6aI"
-  },
-  {
-   "id": "UU_lIQQVUq4",
-   "title": "심장이식은 시간과의 싸움...!?",
-   "published": "2026-11-29",
-   "url": "https://www.youtube.com/watch?v=UU_lIQQVUq4"
   }
  ],
- "updated": "2026-12-07T22:48:25Z",
+ "updated": "2026-12-08T10:53:11Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
