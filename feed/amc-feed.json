@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3333,
+   "date": "2026-12-11",
+   "title": "World’s First Study Demonstrates Clinical Efficacy of Direct Stereotactic Targeting to Improve the Accuracy of Focused Ultrasound Surgery for Essential Tremor",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3333"
+  },
+  {
    "id": 3332,
    "date": "2026-12-07",
    "title": "Asan Medical Center Reaches 2,000 Minimally Invasive Adrenalectomies Using a Posterior Rather Than an Abdominal Approach",
@@ -29,53 +35,47 @@
    "date": "2026-11-27",
    "title": "20,000 People in Their 30s Diagnosed with Cancer Annually, Prompting Discussion on How to Overcome Early-Onset Cancer",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3327"
-  },
-  {
-   "id": 3324,
-   "date": "2026-11-25",
-   "title": "Russian Medical Team Performs First Thyroid Radiofrequency Ablation in Russia After Training at Asan Medical Center",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3324"
   }
  ],
  "videos": [
+  {
+   "id": "fF5a5i4rBOM",
+   "title": "위암의 진단과 내시경 치료 [2026년 위암 건강강좌]",
+   "published": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=fF5a5i4rBOM"
+  },
+  {
+   "id": "yg7ZjRzkCHM",
+   "title": "위암의 수술 치료 [2026년 위암 건강강좌]",
+   "published": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=yg7ZjRzkCHM"
+  },
+  {
+   "id": "-Bx_ghEgV2U",
+   "title": "위암의 항암 치료 [2026년 위암 건강강좌]",
+   "published": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=-Bx_ghEgV2U"
+  },
+  {
+   "id": "NlpPpvIavNo",
+   "title": "위암 환자의 영양 관리 [2026년 위암 건강강좌]",
+   "published": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=NlpPpvIavNo"
+  },
+  {
+   "id": "blbhiM65CfI",
+   "title": "연속혈당측정기의 장점?",
+   "published": "2026-12-11",
+   "url": "https://www.youtube.com/watch?v=blbhiM65CfI"
+  },
   {
    "id": "oHiphgjhKTI",
    "title": "최소침습 심장수술의 장점",
    "published": "2026-12-08",
    "url": "https://www.youtube.com/watch?v=oHiphgjhKTI"
-  },
-  {
-   "id": "olGzO1bKsKo",
-   "title": "최신 연구들로 검증된 심장수술",
-   "published": "2026-12-07",
-   "url": "https://www.youtube.com/watch?v=olGzO1bKsKo"
-  },
-  {
-   "id": "bCLvgUN3GyU",
-   "title": "[심장]  통증이 적고 회복이 빠른 최신 심장수술 ㅣ 연구 결과로 검증된 최소침습 수술의 효과 ㅣ 심장혈관흉부외과 유재석 교수",
-   "published": "2026-12-04",
-   "url": "https://www.youtube.com/watch?v=bCLvgUN3GyU"
-  },
-  {
-   "id": "pBWL4Byu_Y0",
-   "title": "가슴뼈를 열지 않는 최소침습 심장수술",
-   "published": "2026-12-04",
-   "url": "https://www.youtube.com/watch?v=pBWL4Byu_Y0"
-  },
-  {
-   "id": "RrrD7FeYAIc",
-   "title": "췌장암 진단, 그리고 다시 일상을 찾아가기까지 | 실제 환자가 전하는 희망 이야기",
-   "published": "2026-12-04",
-   "url": "https://www.youtube.com/watch?v=RrrD7FeYAIc"
-  },
-  {
-   "id": "GRV8p94H6aI",
-   "title": "가장 작은 생명들을 지키는 사람들이 있습니다. [신생아과 의사 편 - 하루;병원에 사는 사람들]",
-   "published": "2026-12-03",
-   "url": "https://www.youtube.com/watch?v=GRV8p94H6aI"
   }
  ],
- "updated": "2026-12-10T18:01:55Z",
+ "updated": "2026-12-11T09:11:40Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -92,14 +92,6 @@
   {
    "src": "video",
    "title": "긴 치료의 시간을 지나 전하는 마음 | 리얼스토리"
-  },
-  {
-   "src": "video",
-   "title": "오래도록 우리에게 힘이 될 기억 | 리얼스토리"
-  },
-  {
-   "src": "video",
-   "title": "생후 50일, 예솔이의 시간이 멈추는 듯했습니다 | 리얼스토리"
   }
  ],
  "errors": []
