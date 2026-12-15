@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3334,
+   "date": "2026-12-15",
+   "title": "Turning Employees’ Workplace Ideas into AI Solutions",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3334"
+  },
+  {
    "id": 3333,
    "date": "2026-12-11",
    "title": "World’s First Study Demonstrates Clinical Efficacy of Direct Stereotactic Targeting to Improve the Accuracy of Focused Ultrasound Surgery for Essential Tremor",
@@ -29,12 +35,6 @@
    "date": "2026-12-03",
    "title": "Cholesterol Management Needed Early in Treatment with Oral Medications for Atopic Dermatitis and Rheumatoid Arthritis",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3329"
-  },
-  {
-   "id": 3327,
-   "date": "2026-11-27",
-   "title": "20,000 People in Their 30s Diagnosed with Cancer Annually, Prompting Discussion on How to Overcome Early-Onset Cancer",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3327"
   }
  ],
  "videos": [
@@ -75,7 +75,7 @@
    "url": "https://www.youtube.com/watch?v=oHiphgjhKTI"
   }
  ],
- "updated": "2026-12-14T19:01:55Z",
+ "updated": "2026-12-15T15:23:42Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
