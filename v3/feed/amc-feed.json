@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "0RtgKfNUumI",
+   "title": "젊은 대장암 발생 세계 최상위권? 20·30대도 안심할 수 없는 이유",
+   "published": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=0RtgKfNUumI"
+  },
+  {
    "id": "fF5a5i4rBOM",
    "title": "위암의 진단과 내시경 치료 [2026년 위암 건강강좌]",
    "published": "2026-12-11",
@@ -67,15 +73,9 @@
    "title": "연속혈당측정기의 장점?",
    "published": "2026-12-11",
    "url": "https://www.youtube.com/watch?v=blbhiM65CfI"
-  },
-  {
-   "id": "oHiphgjhKTI",
-   "title": "최소침습 심장수술의 장점",
-   "published": "2026-12-08",
-   "url": "https://www.youtube.com/watch?v=oHiphgjhKTI"
   }
  ],
- "updated": "2026-12-15T15:23:40Z",
+ "updated": "2026-12-16T08:29:46Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
