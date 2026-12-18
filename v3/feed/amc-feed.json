@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "ua4cH-RxQY8",
+   "title": "액상과당을 많이 마시면 대장암 위험 높아진다?",
+   "published": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=ua4cH-RxQY8"
+  },
+  {
    "id": "0RtgKfNUumI",
    "title": "젊은 대장암 발생 세계 최상위권? 20·30대도 안심할 수 없는 이유",
    "published": "2026-12-16",
@@ -67,15 +73,9 @@
    "title": "위암 환자의 영양 관리 [2026년 위암 건강강좌]",
    "published": "2026-12-11",
    "url": "https://www.youtube.com/watch?v=NlpPpvIavNo"
-  },
-  {
-   "id": "blbhiM65CfI",
-   "title": "연속혈당측정기의 장점?",
-   "published": "2026-12-11",
-   "url": "https://www.youtube.com/watch?v=blbhiM65CfI"
   }
  ],
- "updated": "2026-12-17T21:59:49Z",
+ "updated": "2026-12-18T05:13:03Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -88,10 +88,6 @@
   {
    "src": "news",
    "title": "Asan Medical Center Receives National Certification for Its Electronic Medical Record System, AMIS 3.0"
-  },
-  {
-   "src": "video",
-   "title": "긴 치료의 시간을 지나 전하는 마음 | 리얼스토리"
   }
  ],
  "errors": []
