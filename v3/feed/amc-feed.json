@@ -75,7 +75,7 @@
    "url": "https://www.youtube.com/watch?v=NlpPpvIavNo"
   }
  ],
- "updated": "2026-12-20T04:53:13Z",
+ "updated": "2026-12-20T12:04:46Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -90,7 +90,5 @@
    "title": "Asan Medical Center Receives National Certification for Its Electronic Medical Record System, AMIS 3.0"
   }
  ],
- "errors": [
-  "video: <HTTPError 503: 'Service Unavailable'>"
- ]
+ "errors": []
 }
