@@ -39,43 +39,43 @@
  ],
  "videos": [
   {
-   "id": "JD_sVRAa9X4",
-   "title": "염증성 장질환의 식이치료와 영양관리 | 박소원 교수",
-   "published": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=JD_sVRAa9X4"
+   "id": "4PA7v7yuqWM",
+   "title": "수술로 떼어낼 수 없는 것, 불안",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=4PA7v7yuqWM"
   },
   {
-   "id": "AyRypu_EACM",
-   "title": "염증성 장질환의 최신 약물치료 | 금보라 교수",
-   "published": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=AyRypu_EACM"
+   "id": "TNt4yJpFeXA",
+   "title": "간유리 음영, 폐암일까?",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=TNt4yJpFeXA"
   },
   {
-   "id": "u7vwXNFWXws",
-   "title": "대장암은 혈변이 있어야 의심할 수 있나요?",
-   "published": "2026-12-21",
-   "url": "https://www.youtube.com/watch?v=u7vwXNFWXws"
+   "id": "MzQewZ92gWU",
+   "title": "[환자맞춤 폐암 수술] 암은 제거하고 기능은 살리는 환자 맞춤형 폐암 수술 : 심장혈관흉부외과 최세훈 교수ㅣ동아아산건강강좌",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=MzQewZ92gWU"
   },
   {
-   "id": "5PUtDsHlgBQ",
-   "title": "대장내시경 검사, 젊은 나이부터 받으면 좋다?",
-   "published": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=5PUtDsHlgBQ"
+   "id": "Wp_oo1IgmXg",
+   "title": "같은 폐암인데 수술 범위는 왜 다를까?",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=Wp_oo1IgmXg"
   },
   {
-   "id": "ua4cH-RxQY8",
-   "title": "액상과당을 많이 마시면 대장암 위험 높아진다?",
-   "published": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=ua4cH-RxQY8"
+   "id": "KCySQR3waqg",
+   "title": "폐암, 꼭 기억해야 할 3가지",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
   },
   {
-   "id": "0RtgKfNUumI",
-   "title": "젊은 대장암 발생 세계 최상위권? 20·30대도 안심할 수 없는 이유",
-   "published": "2026-12-16",
-   "url": "https://www.youtube.com/watch?v=0RtgKfNUumI"
+   "id": "LqFDBim7PpA",
+   "title": "폐암이 보내는 몸의 신호",
+   "published": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=LqFDBim7PpA"
   }
  ],
- "updated": "2026-12-23T05:54:27Z",
+ "updated": "2026-12-23T13:39:56Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -84,9 +84,11 @@
   {
    "src": "news",
    "title": "[AMC Real Story] The Day We’ve Been Waiting For: A Baby Diagnosed with Acute Myeloid Leukemia at Just 50 Days Old"
+  },
+  {
+   "src": "video",
+   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
   }
  ],
- "errors": [
-  "video: <HTTPError 503: 'Service Unavailable'>"
- ]
+ "errors": []
 }
