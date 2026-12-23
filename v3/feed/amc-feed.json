@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3337,
+   "date": "2026-12-23",
+   "title": "Asan Medical Center Wins Grand Prize for Excellence in Healthcare Data Quality",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3337"
+  },
+  {
    "id": 3336,
    "date": "2026-12-22",
    "title": "Underlying Conditions and Vessel Size Both Matter in Deciding Whether to Replace the Aorta During Aortic Valve Surgery",
@@ -29,12 +35,6 @@
    "date": "2026-12-07",
    "title": "Asan Medical Center Reaches 2,000 Minimally Invasive Adrenalectomies Using a Posterior Rather Than an Abdominal Approach",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3332"
-  },
-  {
-   "id": 3331,
-   "date": "2026-12-04",
-   "title": "BTS Member Jin Donates 100 Million KRW to Asan Medical Center",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3331"
   }
  ],
  "videos": [
@@ -75,7 +75,7 @@
    "url": "https://www.youtube.com/watch?v=0RtgKfNUumI"
   }
  ],
- "updated": "2026-12-22T22:59:57Z",
+ "updated": "2026-12-23T05:54:27Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
@@ -86,5 +86,7 @@
    "title": "[AMC Real Story] The Day We’ve Been Waiting For: A Baby Diagnosed with Acute Myeloid Leukemia at Just 50 Days Old"
   }
  ],
- "errors": []
+ "errors": [
+  "video: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
