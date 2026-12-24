@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "FlLnzWMQYGI",
+   "title": "중증 아토피 피부염 환아를 위한 젖은 붕대 치료법",
+   "published": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=FlLnzWMQYGI"
+  },
+  {
    "id": "4PA7v7yuqWM",
    "title": "수술로 떼어낼 수 없는 것, 불안",
    "published": "2026-12-23",
@@ -67,15 +73,9 @@
    "title": "폐암, 꼭 기억해야 할 3가지",
    "published": "2026-12-23",
    "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
-  },
-  {
-   "id": "LqFDBim7PpA",
-   "title": "폐암이 보내는 몸의 신호",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=LqFDBim7PpA"
   }
  ],
- "updated": "2026-12-23T20:38:51Z",
+ "updated": "2026-12-24T01:24:29Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
