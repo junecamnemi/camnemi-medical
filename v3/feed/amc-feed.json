@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3338,
+   "date": "2026-12-24",
+   "title": "Global Recognition for Clinical and Research Excellence: Asan Medical Center’s Top 10 Stories of 2026",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3338"
+  },
+  {
    "id": 3337,
    "date": "2026-12-23",
    "title": "Asan Medical Center Wins Grand Prize for Excellence in Healthcare Data Quality",
@@ -29,12 +35,6 @@
    "date": "2026-12-11",
    "title": "World’s First Study Demonstrates Clinical Efficacy of Direct Stereotactic Targeting to Improve the Accuracy of Focused Ultrasound Surgery for Essential Tremor",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3333"
-  },
-  {
-   "id": 3332,
-   "date": "2026-12-07",
-   "title": "Asan Medical Center Reaches 2,000 Minimally Invasive Adrenalectomies Using a Posterior Rather Than an Abdominal Approach",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3332"
   }
  ],
  "videos": [
@@ -75,16 +75,12 @@
    "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
   }
  ],
- "updated": "2026-12-24T01:24:26Z",
+ "updated": "2026-12-24T10:13:38Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
  "excluded": [
-  {
-   "src": "news",
-   "title": "[AMC Real Story] The Day We’ve Been Waiting For: A Baby Diagnosed with Acute Myeloid Leukemia at Just 50 Days Old"
-  },
   {
    "src": "video",
    "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
