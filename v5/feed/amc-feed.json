@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3339,
+   "date": "2026-12-28",
+   "title": "New Safety Net Helps Reduce Diagnostic Errors in AI-Assisted Emergency Brain Imaging",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3339"
+  },
+  {
    "id": 3338,
    "date": "2026-12-24",
    "title": "Global Recognition for Clinical and Research Excellence: Asan Medical Center’s Top 10 Stories of 2026",
@@ -29,18 +35,12 @@
    "date": "2026-12-15",
    "title": "Turning Employees’ Workplace Ideas into AI Solutions",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3334"
-  },
-  {
-   "id": 3333,
-   "date": "2026-12-11",
-   "title": "World’s First Study Demonstrates Clinical Efficacy of Direct Stereotactic Targeting to Improve the Accuracy of Focused Ultrasound Surgery for Essential Tremor",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3333"
   }
  ],
  "videos": [
   {
    "id": "FlLnzWMQYGI",
-   "title": "중증 아토피 피부염 환아를 위한 젖은 붕대 치료법",
+   "title": "중증 아토피 피부염 환아를 위한 젖은 붕대 치료법",
    "published": "2026-12-24",
    "url": "https://www.youtube.com/watch?v=FlLnzWMQYGI"
   },
@@ -75,7 +75,7 @@
    "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
   }
  ],
- "updated": "2026-12-28T01:00:33Z",
+ "updated": "2026-12-28T11:18:06Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
