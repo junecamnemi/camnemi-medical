@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3340,
+   "date": "2026-12-29",
+   "title": "Professor Jee Myung Yang of the Department of Ophthalmology at Asan Medical Center Wins Korean Retina Society Academic Award",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3340"
+  },
+  {
    "id": 3339,
    "date": "2026-12-28",
    "title": "New Safety Net Helps Reduce Diagnostic Errors in AI-Assisted Emergency Brain Imaging",
@@ -29,12 +35,6 @@
    "date": "2026-12-18",
    "title": "Asan Medical Center Shares Living Donor Liver Transplantation Techniques with Kazakhstan",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3335"
-  },
-  {
-   "id": 3334,
-   "date": "2026-12-15",
-   "title": "Turning Employees’ Workplace Ideas into AI Solutions",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3334"
   }
  ],
  "videos": [
@@ -75,16 +75,13 @@
    "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
   }
  ],
- "updated": "2026-12-28T22:22:26Z",
+ "updated": "2026-12-29T06:59:28Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [
-  {
-   "src": "video",
-   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
-  }
- ],
- "errors": []
+ "excluded": [],
+ "errors": [
+  "video: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
