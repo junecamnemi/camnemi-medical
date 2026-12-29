@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "vDs9d6Vd7-k",
+   "title": "비염 예방하는 생활 습관 5가지",
+   "published": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=vDs9d6Vd7-k"
+  },
+  {
    "id": "cY3zuqwvN8M",
    "title": "수술이 어려운 간암, 방사선색전술이 선택지가 될 수 있을까?",
    "published": "2026-12-29",
@@ -67,15 +73,9 @@
    "title": "[환자맞춤 폐암 수술] 암은 제거하고 기능은 살리는 환자 맞춤형 폐암 수술 : 심장혈관흉부외과 최세훈 교수ㅣ동아아산건강강좌",
    "published": "2026-12-23",
    "url": "https://www.youtube.com/watch?v=MzQewZ92gWU"
-  },
-  {
-   "id": "Wp_oo1IgmXg",
-   "title": "같은 폐암인데 수술 범위는 왜 다를까?",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=Wp_oo1IgmXg"
   }
  ],
- "updated": "2026-12-29T17:12:16Z",
+ "updated": "2026-12-29T23:31:16Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
