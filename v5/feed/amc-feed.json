@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "cY3zuqwvN8M",
+   "title": "수술이 어려운 간암, 방사선색전술이 선택지가 될 수 있을까?",
+   "published": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=cY3zuqwvN8M"
+  },
+  {
    "id": "FlLnzWMQYGI",
    "title": "중증 아토피 피부염 환아를 위한 젖은 붕대 치료법",
    "published": "2026-12-24",
@@ -67,21 +73,18 @@
    "title": "같은 폐암인데 수술 범위는 왜 다를까?",
    "published": "2026-12-23",
    "url": "https://www.youtube.com/watch?v=Wp_oo1IgmXg"
-  },
-  {
-   "id": "KCySQR3waqg",
-   "title": "폐암, 꼭 기억해야 할 3가지",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=KCySQR3waqg"
   }
  ],
- "updated": "2026-12-29T06:59:28Z",
+ "updated": "2026-12-29T17:12:14Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [],
- "errors": [
-  "video: <HTTPError 503: 'Service Unavailable'>"
- ]
+ "excluded": [
+  {
+   "src": "video",
+   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
+  }
+ ],
+ "errors": []
 }
