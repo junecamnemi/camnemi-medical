@@ -75,16 +75,13 @@
    "url": "https://www.youtube.com/watch?v=MzQewZ92gWU"
   }
  ],
- "updated": "2026-12-29T23:31:16Z",
+ "updated": "2026-12-30T06:11:27Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [
-  {
-   "src": "video",
-   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
-  }
- ],
- "errors": []
+ "excluded": [],
+ "errors": [
+  "video: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
