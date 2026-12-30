@@ -39,6 +39,12 @@
  ],
  "videos": [
   {
+   "id": "_JupbhRvUkY",
+   "title": "젖은 붕대 웻랩 치료 시 주의사항",
+   "published": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=_JupbhRvUkY"
+  },
+  {
    "id": "vDs9d6Vd7-k",
    "title": "비염 예방하는 생활 습관 5가지",
    "published": "2026-12-29",
@@ -67,21 +73,18 @@
    "title": "간유리 음영, 폐암일까?",
    "published": "2026-12-23",
    "url": "https://www.youtube.com/watch?v=TNt4yJpFeXA"
-  },
-  {
-   "id": "MzQewZ92gWU",
-   "title": "[환자맞춤 폐암 수술] 암은 제거하고 기능은 살리는 환자 맞춤형 폐암 수술 : 심장혈관흉부외과 최세훈 교수ㅣ동아아산건강강좌",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=MzQewZ92gWU"
   }
  ],
- "updated": "2026-12-30T06:11:25Z",
+ "updated": "2026-12-30T14:13:11Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [],
- "errors": [
-  "video: <HTTPError 503: 'Service Unavailable'>"
- ]
+ "excluded": [
+  {
+   "src": "video",
+   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
+  }
+ ],
+ "errors": []
 }
