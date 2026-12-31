@@ -1,6 +1,12 @@
 {
  "news": [
   {
+   "id": 3341,
+   "date": "2026-12-31",
+   "title": "Asan Medical Center Publishes Its First Outcomes Book on the Treatment of Severe Heart Disease",
+   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3341"
+  },
+  {
    "id": 3340,
    "date": "2026-12-29",
    "title": "Professor Jee Myung Yang of the Department of Ophthalmology at Asan Medical Center Wins Korean Retina Society Academic Award",
@@ -29,12 +35,6 @@
    "date": "2026-12-22",
    "title": "Underlying Conditions and Vessel Size Both Matter in Deciding Whether to Replace the Aorta During Aortic Valve Surgery",
    "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3336"
-  },
-  {
-   "id": 3335,
-   "date": "2026-12-18",
-   "title": "Asan Medical Center Shares Living Donor Liver Transplantation Techniques with Kazakhstan",
-   "url": "https://news-en.amc.seoul.kr/news/eng/detail.do?cntId=3335"
   }
  ],
  "videos": [
@@ -75,16 +75,13 @@
    "url": "https://www.youtube.com/watch?v=TNt4yJpFeXA"
   }
  ],
- "updated": "2026-12-30T21:18:11Z",
+ "updated": "2026-12-31T06:10:27Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [
-  {
-   "src": "video",
-   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
-  }
- ],
- "errors": []
+ "excluded": [],
+ "errors": [
+  "video: <HTTPError 503: 'Service Unavailable'>"
+ ]
 }
