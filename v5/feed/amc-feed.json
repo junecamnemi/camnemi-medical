@@ -39,6 +39,18 @@
  ],
  "videos": [
   {
+   "id": "an64cXXhWFQ",
+   "title": "🎅 산타 최예나가 어린이병원에 나타났다?! 🎁 💝",
+   "published": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=an64cXXhWFQ"
+  },
+  {
+   "id": "N-eZ9L7yVPw",
+   "title": "비염 치료 무조건 해야하는 이유",
+   "published": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=N-eZ9L7yVPw"
+  },
+  {
    "id": "_JupbhRvUkY",
    "title": "젖은 붕대 웻랩 치료 시 주의사항",
    "published": "2026-12-30",
@@ -61,27 +73,18 @@
    "title": "중증 아토피 피부염 환아를 위한 젖은 붕대 치료법",
    "published": "2026-12-24",
    "url": "https://www.youtube.com/watch?v=FlLnzWMQYGI"
-  },
-  {
-   "id": "4PA7v7yuqWM",
-   "title": "수술로 떼어낼 수 없는 것, 불안",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=4PA7v7yuqWM"
-  },
-  {
-   "id": "TNt4yJpFeXA",
-   "title": "간유리 음영, 폐암일까?",
-   "published": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=TNt4yJpFeXA"
   }
  ],
- "updated": "2026-12-31T06:10:28Z",
+ "updated": "2026-12-31T14:25:43Z",
  "channel": {
   "youtube": "https://www.youtube.com/channel/UC08tP3KIyCK9vYNZm5qQuiw",
   "newsroom": "https://news-en.amc.seoul.kr/news/eng/main.do"
  },
- "excluded": [],
- "errors": [
-  "video: <HTTPError 503: 'Service Unavailable'>"
- ]
+ "excluded": [
+  {
+   "src": "video",
+   "title": "[폐암의 진단과 치료, 중재기관지내시경] 완치가능성을 높이는 폐암 조기진단 : 호흡기내과 지원준 교수ㅣ동아아산건강강좌"
+  }
+ ],
+ "errors": []
 }
